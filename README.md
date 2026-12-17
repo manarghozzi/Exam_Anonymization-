@@ -30,10 +30,3 @@ streamlit run 4_app_streamlit.py
 - `profs.xlsx` : colonnes `prof`, `matiere`, `classe`.
 - `etudiants/<classe>.xlsx` : colonnes `nom`, `prenom`. Le nom du fichier doit être identique à la classe indiquée dans `profs.xlsx`.
 Voir le dossier `exemples/`.
-
-- Le redressage par les 4 carrés n'est pas encore implémenté dans l'interface.
-- Le QR principal de l'émargement n'est pas encore décodé automatiquement.
-- Le module de correction QCM est séparé.
-
-## Confidentialité
-Ne jamais publier `profs.xlsx`, le dossier `etudiants/`, la base `.db` ni les PDF générés.
